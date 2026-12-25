@@ -259,8 +259,6 @@ const dayLabel = (date) => {
   const day = describeDay(date);
   return `${day.weekday}, ${day.date} ${day.month}`;
 };
-const dayReply = (date) =>
-  calendar.specialDates[`${date.getMonth() + 1}-${date.getDate()}`] ?? calendar.weekdayReplies[date.getDay()];
 
 function chooseDay() {
   const text = ui.calendar;
@@ -304,7 +302,7 @@ function chooseDay() {
       });
     }));
 
-    reply.textContent = chosen ? dayReply(chosen) : text.empty;
+    reply.textContent = chosen ? '' : text.empty;
     next.hidden = !chosen;
   }
 

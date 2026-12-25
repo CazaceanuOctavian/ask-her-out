@@ -335,8 +335,7 @@ test('AT-06', 'every string equals content.ro.json', async () => {
       const day = new Date(2026, 11 + offset, d);
       if (day < firstDay) continue;
       await click(page, `${calendar.weekdaysSundayFirst[day.getDay()]}, ${d} ${calendar.months[day.getMonth()]}`);
-      const special = calendar.specialDates[`${day.getMonth() + 1}-${d}`];
-      assert.equal(await reply(page), special ?? calendar.weekdayReplies[day.getDay()]);
+      assert.equal(await reply(page), '');
     }
     if (offset < 6) await click(page, ui.calendar.nextMonth);
   }

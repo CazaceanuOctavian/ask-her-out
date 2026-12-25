@@ -256,23 +256,7 @@
       "joi",
       "vineri",
       "sâmbătă"
-    ],
-    "weekdayReplies": [
-      "Duminică. Ziua oficială a sarmalelor.",
-      "Luni? Curajos. Salvezi cea mai grea zi din săptămână.",
-      "Marți, trei ceasuri bune.",
-      "Miercuri. Mijlocul săptămânii tocmai a devenit partea ei cea mai bună.",
-      "Joi, adică vineri mică. Se aprobă.",
-      "Vineri. Clasic, elegant, fără greșeală.",
-      "Sâmbătă. Tot Loloieștiul e liber."
-    ],
-    "specialDates": {
-      "12-24": "În Ajun? Aduc colinde și îmi cer scuze pentru sarmale.",
-      "12-25": "De Crăciun! Aduc sarmalele mamei, ca probă la dosar.",
-      "12-26": "A doua zi de Crăciun, prima zi de resincronizare.",
-      "1-1": "Pe 1 ianuarie. Să începem anul cum trebuie.",
-      "2-14": "De Valentine’s Day. Fără presiune, deci."
-    }
+    ]
   },
   "ui": {
     "documentTitle": "Examenul sarmalelor",
