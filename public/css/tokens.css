@@ -1,0 +1,28 @@
+/* Design tokens. Single source of truth: components use these names, never raw hex. */
+:root{
+  color-scheme: light;
+  /* colour */
+  --wall:#2f52e0;        /* page ground: painted brick wall, also the table cloth */
+  --wall-line:#1b37ab;   /* brick joints */
+  --wall-dot:#2342c0;    /* table-cloth dots */
+  --paper:#ffffff;       /* cards, bubble, tidy button */
+  --ink:#111111;         /* text, every outline, primary button */
+  --yellow:#ffd91a;      /* selected option, ticket, mural sun field, focus ring */
+  --pink:#e0245e;        /* accent: counter, 97%, progress, selected day, button edge */
+  --option:#e3e9ff;      /* option, calendar and progress ground */
+  --option-hover:#c8d4ff;/* hover (pointer devices only) */
+  --bars-dark:#d6d1e0;   /* "Nu" cage bars */
+  --bars-light:#f3f1f7;
+  --float-shadow:#0d1c5c;/* ticket ground shadow */
+  /* type */
+  --font-title:"Rubik",Nunito,system-ui,sans-serif;  /* only the 900 face is loaded */
+  --font-body:"Nunito",system-ui,sans-serif;         /* 500 body, 700 options, 800 labels */
+  /* shape */
+  --outline:4px solid var(--ink);
+  --r-card:22px; --r-button:16px; --r-calendar:20px; --r-ticket:18px; --r-day:12px;
+  --edge:0 7px 0 var(--ink);          /* card */
+  --edge-button:0 5px 0 var(--pink);  /* primary button */
+  /* motion */
+  --ease-pop:cubic-bezier(.3,1.5,.6,1);
+  --ease-bubble:cubic-bezier(.3,1.7,.5,1);
+}

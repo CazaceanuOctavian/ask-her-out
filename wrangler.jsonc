@@ -1,0 +1,7 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "examenul-sarmalelor",
+  "compatibility_date": "2026-12-01",
+  // Static files only, no Worker script
+  "assets": { "directory": "./public" }
+}

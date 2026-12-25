@@ -1,0 +1,26 @@
+# File names carry no version, so HTML, CSS and JS are revalidated on every visit.
+# Matching rules are joined, so no path below may match two Cache-Control lines.
+/*
+  X-Robots-Tag: noindex, nofollow
+  X-Content-Type-Options: nosniff
+
+/
+  Cache-Control: no-cache
+
+/css/*
+  Cache-Control: no-cache
+
+/js/*
+  Cache-Control: no-cache
+
+/img/*
+  Cache-Control: public, max-age=86400
+
+/svg/*
+  Cache-Control: public, max-age=86400
+
+/fonts/*
+  Cache-Control: public, max-age=2592000
+
+/vendor/*
+  Cache-Control: public, max-age=2592000

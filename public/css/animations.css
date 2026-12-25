@@ -1,0 +1,9 @@
+/* Keyframes, copied from the approved page. Timings and where each is used: section 4 of the spec. */
+@keyframes drop{from{transform:translateY(-300px) rotate(-30deg)}}
+@keyframes pop{from{opacity:0;scale:0}}
+@keyframes wig{from{rotate:-1.2deg}to{rotate:1.8deg;translate:0 -5px}}
+@keyframes fallin{0%{transform:translateY(-110vh) rotate(-16deg);animation-timing-function:cubic-bezier(.5,0,.9,.6)}52%{transform:translateY(14px) rotate(3deg);animation-timing-function:ease-out}68%{transform:translateY(-46px) rotate(-2deg);animation-timing-function:ease-in}82%{transform:translateY(6px) rotate(1deg);animation-timing-function:ease-out}92%{transform:translateY(-8px)}100%{transform:none}}
+@keyframes hover{to{transform:translateY(-14px) rotate(-1.6deg)}}
+@keyframes shade{to{transform:scale(.8);opacity:.25}}
+@keyframes fall{to{transform:translateY(calc(100vh + 200px)) rotate(400deg)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rain{display:none}}
