@@ -284,8 +284,7 @@ export const content = {
     intro: {
       title: "Miruna, ai fost convocată la un quiz foarte serios",
       text: "Șase întrebări, niciun răspuns greșit. Pregătește-te",
-      start: "Sunt pregătită, începem",
-      hint: "Psst: renul, cărțile și ceașca se pot apuca și arunca."
+      start: "Sunt pregătită, începem"
     },
     scene: {
       tidy: "Pune totul la loc"

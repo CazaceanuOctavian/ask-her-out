@@ -275,7 +275,7 @@ const strings = (page) => page.evaluate(() => {
 });
 
 test('AT-06', 'every string equals content.ro.json', async () => {
-  const introText = [ui.intro.title, ui.intro.text, ui.intro.start, ui.intro.hint];
+  const introText = [ui.intro.title, ui.intro.text, ui.intro.start];
   const plain = await open({ javaScriptEnabled: false });
   assert.deepEqual(await plain.locator('#card > *').allTextContents(), introText);
 

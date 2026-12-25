@@ -42,12 +42,11 @@ const show = (...children) => card.replaceChildren(...children);
 // ---- S00 ----
 
 function intro() {
-  const { title, text, start, hint } = ui.intro;
+  const { title, text, start } = ui.intro;
   show(
     h('h1', { tabindex: -1 }, title),
     h('p', {}, text),
     button('primary', start, () => go(0), { id: 'start' }),
-    h('p', { class: 'hint' }, hint),
   );
 }
 

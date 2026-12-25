@@ -40,7 +40,6 @@ button:focus-visible,input:focus-visible{outline:4px solid var(--yellow);outline
 
 /* ---- C-05 Card ---- */
 .card{background:var(--paper);border:var(--outline);border-radius:var(--r-card);padding:clamp(20px,4vw,36px);box-shadow:var(--edge)}
-.hint{font-weight:800;margin:18px 0 0}
 .counter{font-weight:800;color:var(--pink);font-size:15px;margin-bottom:6px}
 
 /* ---- C-07 Option ---- */
