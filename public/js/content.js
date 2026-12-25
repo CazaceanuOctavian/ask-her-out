@@ -311,7 +311,7 @@ export const content = {
       no: "Nu"
     },
     plans: {
-      title: "A zis da! Loloiești e în sărbătoare",
+      title: "A zis da!",
       text: "Poți bifa mai multe, nu ne grăbește nimeni.",
       next: "Alegem ziua",
       reply2to3: "{n} planuri. Îmi place cum gândești.",
